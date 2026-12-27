@@ -11,4 +11,3 @@ class Solution:
                 l+=2
             else:
                 l+=1
-        
