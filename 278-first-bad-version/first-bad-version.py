@@ -3,9 +3,6 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        # for i in range(1,n+1):
-        #     if isBadVersion(i):
-        #         return i
         l = 1
         e = n
         while l < e:
